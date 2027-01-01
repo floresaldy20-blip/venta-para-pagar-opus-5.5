@@ -11,6 +11,12 @@
 - Nunca burlarse de las clientas ni retarlas, aunque sea en chiste o en boca de Coral. El carrusel "lo que tu amiga emprendedora se muere por decirles a sus clientas" se descartó por esto.
 - Antes de mostrar una idea, preguntarse cómo queda Ancladas si la ve una clienta. Si queda mal, no se muestra.
 
+## Dónde falla la ejecución (Aldy, 1/1)
+
+- Las ideas suelen ser buenas y se rompen al final, cuando se le da una tarea a la gente ("mandáselo a", "comentá", "elegí un número", "arrobá"). La pieza termina en el chiste o en la historia, sin pedido.
+- Le gustó la animación del reel de Coral en formato chat.
+- No cambiar de tema sin contexto: lo que se publica sigue la historia que ya empezó.
+
 ## Cómo compra la gente (regla de Aldy, vale para cualquier marca)
 
 - Nadie entra a Instagram a comprar. La gente entra a pasar el rato, y nadie compra porque vio una historia.
