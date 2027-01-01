@@ -21,7 +21,9 @@ Precios tomados de https://ancladasshop.netlify.app el 31/12/2026. Efectivo: 10%
 
 ## Cómo se busca la venta
 
-- Las historias no venden: no se publica ninguna más para este objetivo.
+- Las historias no venden. Sirven para que alguien conteste, porque Instagram solo deja responder dentro de las 24 horas del último mensaje de la persona.
+- `charla-1-tres-tipos.png` pide un número; `charla-2-para-quien.png` pregunta a quién falta regalarle en Reyes (miércoles 6). Ninguna muestra productos ni precios.
+- En la charla se dan ideas de regalo de verdad. Un producto propio se ofrece solo si encaja, con stock confirmado.
 - La meta es ganancia limpia, no total cobrado.
 - La mayoría de las ventas cobradas vino de gente conocida.
 - Primero, quienes ya pidieron un producto concreto y no cerraron. Después, conocidas, de a una y por un motivo real.
