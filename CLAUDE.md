@@ -9,12 +9,13 @@
 
 ## Cómo se charla con quien responde
 
-- Primero la carta, sacada del oráculo de Aldy y Cande. Mientras no esté el oráculo, no se le responde a nadie: las de `mensajes-2027.md` no se usan.
+- Primero la carta, sacada del oráculo de Aldy y Cande. Está en Google Drive y no se copia a este repositorio. Las de `mensajes-2027.md` no se usan.
 - Después, conversación de verdad: amable, corta, una pregunta por mensaje (por ejemplo, "¿me tenés fe?"), escuchando lo que la persona cuenta.
 - No vender apenas contesta. Son muy pocas personas y cada una vale: el producto aparece solo cuando la charla lo trae.
 - Las historias van con imágenes que cuenten algo, sin productos y con poco texto.
 
 ## Cómo trabajar
 
+- El desafío es conectar con el público de Ancladas; la venta es consecuencia. El trabajo lo hace Claude: no pasarle tareas a Aldy.
 - Frenar, pensar, preguntar y recién después ejecutar un plan.
 - El repositorio es público: no guardar nombres, usuarios, teléfonos, mails, alias ni claves.

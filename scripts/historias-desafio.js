@@ -16,5 +16,9 @@ const tres=css+`<img src="${src}" style="width:1080px;left:0;top:0;filter:bright
 ${[0,4,1,3,2].map(card).join('')}
 <div class="t" style="top:225px;color:#fff;font-size:78px">No vendí nada.<br><span style="color:#ffd65c">Pero tiro las cartas.</span></div>
 <div class="t" style="top:1455px;color:#fff;font-size:66px;text-shadow:0 4px 24px #0d0630,0 0 10px #0d0630">Mandame un número<br>y te digo qué te trae el 2027</div>`;
-(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});const N={'desafio-1-feliz-anio':uno,'desafio-2-la-orden':dos,'desafio-3-las-cartas':tres};
+const cuatro=css+`<img src="${src}" style="width:1560px;left:-270px;top:-560px;filter:saturate(1.08) brightness(.97)"><div class="a" style="inset:0;background:linear-gradient(#2c1038f2 0,#2c1038cc 20%,#2c103800 32%)"></div>
+<div class="t" style="top:225px;color:#fff;font-size:72px">¿Qué cosa <span style="color:#ffd65c">no</span> te llevás<br>al 2027?</div>
+<div class="a" style="left:225px;top:1010px;width:670px;height:380px;background:linear-gradient(160deg,#e3bb84,#c08c50);transform:rotate(-2deg);box-shadow:0 18px 34px #000a;border-radius:6px;text-align:center;color:#2c1610;font:400 92px/1 Gochi Hand;padding-top:48px">Dejala acá<div style="margin:34px auto 0;width:470px;height:30px;border-radius:15px;background:#1c0d08;box-shadow:inset 0 8px 10px #000,0 2px 0 #f2d3a5"></div><div style="font-size:58px;margin-top:34px">yo me la quedo</div></div>
+<div class="t" style="top:1480px;color:#fff;font-size:58px;text-shadow:0 4px 22px #1a0820,0 0 10px #1a0820,0 0 4px #1a0820">Escribímela por acá<br>y la soltamos juntas.</div>`;
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});const N={'desafio-1-feliz-anio':uno,'desafio-2-la-orden':dos,'desafio-3-las-cartas':tres,'desafio-4-lo-que-no-va':cuatro};
 for(const n in N){await p.setContent(N[n],{waitUntil:'networkidle'});await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:path.join(OUT,n+'.jpg'),type:'jpeg',quality:93})}await b.close()})()
