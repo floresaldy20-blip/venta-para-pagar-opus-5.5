@@ -19,6 +19,17 @@
 - Pedir siempre lo mínimo: un toque, un emoji o un número. No pedir que cuenten algo personal; eso llega solo, si la charla se da.
 - Las historias van con imágenes que cuenten algo, sin productos y con poco texto.
 
+## Lo que aprendió Claude probando (1/1/2027)
+
+- Subir una historia no alcanza. Tres historias con buena imagen: unas 10 vistas cada una en 50 minutos y una sola respuesta del público.
+- El catálogo no le importa a nadie: la historia de carteras tuvo 8 vistas y cero respuestas.
+- Que alguien mande un número no es que quiera charlar. La charla se cortó en mi primera respuesta.
+- Un mensaje y nada más. Si la persona no contesta, no quiere contestar: no insistir, ni con otra carta ni con otra excusa.
+- Lo que hay que mejorar es el primer mensaje: simpatía, humor y una pregunta que dé gusto contestar. No sirve una que cierre o que suene a encuesta.
+- Contestar tarde enfría, y la respuesta automática que llega antes también.
+- Las vistas y los números no son conexión. Conexión es que la persona quiera seguir hablando.
+- No dar por resuelto algo porque quedó lindo: esperar a ver qué hace la gente y cambiar.
+
 ## Cómo trabajar
 
 - El desafío es conectar con el público de Ancladas; la venta es consecuencia. El trabajo lo hace Claude: no pasarle tareas a Aldy.
