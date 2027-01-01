@@ -33,6 +33,15 @@
 - Las vistas y los números no son conexión. Conexión es que la persona quiera seguir hablando.
 - No dar por resuelto algo porque quedó lindo: esperar a ver qué hace la gente y cambiar.
 
+## Comunidad: qué sabemos y cómo se prueba
+
+- Son dos problemas distintos: llegar a desconocidos y que respondan las que ya siguen. Primero las que ya siguen, porque son las que empujan el resto.
+- Punto de partida (1/1/2027): 133 seguidores, 80% mujeres, la mayoría de 25 a 44, más de la mitad de San Lorenzo y Puerto San Martín. Cada historia llega a 15-17 cuentas; contestó 1 persona de afuera.
+- La mayoría no ignora las historias: no las ve. En un día con publicaciones se llega a 20-30 seguidoras, máximo 40.
+- La cuenta sigue a 10 personas: les habla a las seguidoras pero casi no las mira a ellas.
+- El día con más vistas de seguidoras fue el del encuentro del cumple. La comunidad se vive; las historias la cuentan, no la reemplazan.
+- Cada prueba: una sola idea, una semana, y el número que tiene que mover escrito antes de empezar. Si no lo mueve, se anota por qué y se cambia la idea, no el diseño.
+
 ## Cómo trabajar
 
 - El desafío es conectar con el público de Ancladas; la venta es consecuencia. El trabajo lo hace Claude: no pasarle tareas a Aldy.
