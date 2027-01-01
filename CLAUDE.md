@@ -7,6 +7,13 @@
 - Lo único que se le pide a una historia es que alguien conteste. La venta pasa después, en la charla, y solo si esa persona necesita algo.
 - No es un problema de tono, diseño ni texto: no se arregla haciendo una historia mejor.
 
+## Cómo se charla con quien responde
+
+- Primero la carta, sacada del oráculo de Aldy y Cande. Las de `mensajes-2027.md` son solo un respaldo si todavía no hay acceso al oráculo.
+- Después, conversación de verdad: amable, corta, una pregunta por mensaje (por ejemplo, "¿me tenés fe?"), escuchando lo que la persona cuenta.
+- No vender apenas contesta. Son muy pocas personas y cada una vale: el producto aparece solo cuando la charla lo trae.
+- Las historias van con imágenes que cuenten algo, sin productos y con poco texto.
+
 ## Cómo trabajar
 
 - Frenar, pensar, preguntar y recién después ejecutar un plan.
