@@ -15,6 +15,12 @@ Sin interacción no hay mensajes, y sin mensajes no hay ventas. Va primero la in
 - La charla se cortó porque la primera respuesta entregó todo (la carta entera). La próxima tiene que dejar algo abierto.
 - Medir cada semana: cuentas alcanzadas, personas de afuera que escriben y charlas de más de dos mensajes.
 
+## Filtro antes de mostrar una pieza
+
+1. Contexto: alguien que no nos conoce tiene que entender en los primeros segundos quién habla, por qué lo dice y qué tiene que ver con Ancladas.
+2. Motivo: completar "la persona va a escribir ___, porque ___". La gente escribe para hablar de sí misma.
+3. Tono: que sume en positivo. Nada de provocar enojo (se descartó "Puerto San Martín es un barrio de San Lorenzo").
+
 ## Cuidar la marca (va antes que cualquier resultado)
 
 - No se publica nada, ni historias ni publicaciones, sin que Aldy haya visto esa pieza terminada y haya dicho que sí a esa pieza. Un "me gusta la idea" no alcanza.
