@@ -5,6 +5,16 @@
 - **De los ex no se habla. Jamás.** Ni en historias, reels, textos, chistes, cartas, respuestas a la gente, ni como ejemplo inventado en una propuesta.
 - El motivo: es el tema común, corriente y vulgar en el que caen todos. Si una idea sale de un lugar común así, descartarla y buscar otra antes de mostrarla.
 
+## Objetivo 2027 (Aldy, 1/1): que la cuenta tenga interacción
+
+Sin interacción no hay mensajes, y sin mensajes no hay ventas. Va primero la interacción.
+
+- Punto de partida, 1/1: 133 seguidores, las historias llegan a 26 cuentas como máximo, 1 sola persona de afuera contestó y la charla no siguió.
+- Tres problemas en orden: (1) que la vean, (2) que escriban, (3) que la charla siga.
+- Lo que dio mejor señal: los videos de chat de Coral casi no se adelantan (2 toques en 12 vistas, contra 23 en 34 de la historia de feliz año). Son pocos datos.
+- La charla se cortó porque la primera respuesta entregó todo (la carta entera). La próxima tiene que dejar algo abierto.
+- Medir cada semana: cuentas alcanzadas, personas de afuera que escriben y charlas de más de dos mensajes.
+
 ## Cuidar la marca (va antes que cualquier resultado)
 
 - No se publica nada, ni historias ni publicaciones, sin que Aldy haya visto esa pieza terminada y haya dicho que sí a esa pieza. Un "me gusta la idea" no alcanza.
