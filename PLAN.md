@@ -19,15 +19,18 @@ Precios tomados de https://ancladasshop.netlify.app el 31/12/2026. Efectivo: 10%
 | Cartera Toledo + hornito + esencia | $56.500 | $53.600 |
 | Conjunto verde agua + conjunto rojo | $65.800 | $62.500 |
 
-## Publicaciones
+## Historias
 
-- Viernes 1, 18 h: Reyes y carteras
-- Sábado 2, 11 h: lencería y Boca
-- Sábado 2, 18 h: repetir Reyes con las últimas horas para reservar
+Las historias con catálogo y precios no generan identificación, así que se frenaron (carteras ya salió el viernes 1). Ahora van en este orden:
+
+1. `historia-tu-cartera.png`: situación con la que una se identifica
+2. `historia-cual-sos.png`: juego para responder con un número
+3. Video corto de Aldy mostrando su cartera
+
+La venta se conversa por mensaje con quien responde. El producto y el precio aparecen recién ahí.
 
 ## Pendiente
 
-- Terminar la conexión de Instagram
 - Confirmar el alias antes de pasárselo a alguien
 - Confirmar el stock de las historias de Reyes y lencería
 
