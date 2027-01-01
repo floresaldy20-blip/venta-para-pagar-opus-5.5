@@ -5,6 +5,12 @@
 - **De los ex no se habla. Jamás.** Ni en historias, reels, textos, chistes, cartas, respuestas a la gente, ni como ejemplo inventado en una propuesta.
 - El motivo: es el tema común, corriente y vulgar en el que caen todos. Si una idea sale de un lugar común así, descartarla y buscar otra antes de mostrarla.
 
+## Cuidar la marca (va antes que cualquier resultado)
+
+- No se publica nada, ni historias ni publicaciones, sin que Aldy haya visto esa pieza terminada y haya dicho que sí a esa pieza. Un "me gusta la idea" no alcanza.
+- Nunca burlarse de las clientas ni retarlas, aunque sea en chiste o en boca de Coral. El carrusel "lo que tu amiga emprendedora se muere por decirles a sus clientas" se descartó por esto.
+- Antes de mostrar una idea, preguntarse cómo queda Ancladas si la ve una clienta. Si queda mal, no se muestra.
+
 ## Cómo compra la gente (regla de Aldy, vale para cualquier marca)
 
 - Nadie entra a Instagram a comprar. La gente entra a pasar el rato, y nadie compra porque vio una historia.
