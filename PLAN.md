@@ -22,7 +22,8 @@ Precios tomados de https://ancladasshop.netlify.app el 31/12/2026. Efectivo: 10%
 ## Cómo se busca la venta
 
 - Las historias no venden. Sirven para que alguien conteste, porque Instagram solo deja responder dentro de las 24 horas del último mensaje de la persona.
-- La serie `desafio-*` cuenta lo que pasa de verdad: 48 horas, una inteligencia artificial y cero ventas. Quien manda un número recibe su mensaje de `mensajes-2027.md`.
+- La serie `desafio-*` cuenta lo que pasa de verdad: 48 horas, una inteligencia artificial y cero ventas. Quien manda un número del 1 al 5 recibe su carta de `mensajes-2027.md`.
+- Las historias van con una imagen que cuente algo, poco texto y sin productos (regla de Aldy).
 - Seguir la serie cada dos horas con novedades reales. No inventar respuestas, clientas ni ventas.
 - En la charla, primero el mensaje y una pregunta. Un producto se ofrece solo si encaja, con stock confirmado.
 - La meta es ganancia limpia, no total cobrado.
