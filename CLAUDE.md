@@ -53,6 +53,7 @@
 - Seguir a pocas cuentas NO es la causa del silencio (corrección de Aldy): hay cuentas que casi no siguen a nadie y les responden un montón. No convertir un dato llamativo en la causa sin probarlo.
 - Hipótesis sin probar: no queda claro para qué seguir a Ancladas, porque mezcla carteras, remeras de Boca, lencería, duendes y oráculo.
 - El día con más vistas de seguidoras fue el del encuentro del cumple. La comunidad se vive; las historias la cuentan, no la reemplazan.
+- Lo único que hizo comentar a gente de afuera en el último mes: el carrusel de las "pruebas para Papá Noel" (13/12). Mostraba situaciones graciosas y numeradas, y preguntaba cuál era la tuya: 4 comentarios, 2 de afuera, con 39 de alcance. Reconocerse y elegir funciona mejor que hacer un trámite.
 - Cada prueba: una sola idea, una semana, y el número que tiene que mover escrito antes de empezar. Si no lo mueve, se anota por qué y se cambia la idea, no el diseño.
 
 ## Cómo trabajar
