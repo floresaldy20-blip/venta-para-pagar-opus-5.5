@@ -9,7 +9,7 @@
 
 ## Cómo se charla con quien responde
 
-- Primero la carta, sacada del oráculo de Aldy y Cande. Las de `mensajes-2027.md` son solo un respaldo si todavía no hay acceso al oráculo.
+- Primero la carta, sacada del oráculo de Aldy y Cande. Mientras no esté el oráculo, no se le responde a nadie: las de `mensajes-2027.md` no se usan.
 - Después, conversación de verdad: amable, corta, una pregunta por mensaje (por ejemplo, "¿me tenés fe?"), escuchando lo que la persona cuenta.
 - No vender apenas contesta. Son muy pocas personas y cada una vale: el producto aparece solo cuando la charla lo trae.
 - Las historias van con imágenes que cuenten algo, sin productos y con poco texto.
