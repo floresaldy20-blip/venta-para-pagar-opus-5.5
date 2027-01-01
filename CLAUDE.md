@@ -17,6 +17,13 @@
 - Le gustó la animación del reel de Coral en formato chat.
 - No cambiar de tema sin contexto: lo que se publica sigue la historia que ya empezó.
 
+## Qué le gustó a Aldy y qué ya salió (1/1)
+
+- Le gustaron los dos videos de Coral en formato chat animado. Publicados como historias a las 19:23: `coral-1-primer-dia.mp4` y `coral-2-aprende-a-vender.mp4`. Ese es el formato para seguir: chat, chiste, sin pedido al final.
+- De la lista de opciones eligió: regatear con la robot, el producto escondido, Coral describe productos que nunca usó, verdad o mentira sobre ellas. El escondido se probó en cinco versiones y se descartó.
+- El tope de descuento para el regateo no está definido: no ofrecer ninguno.
+- No se pueden borrar historias desde Windsor con esta cuenta. Si algo sale mal, se borra desde el celular.
+
 ## Cómo compra la gente (regla de Aldy, vale para cualquier marca)
 
 - Nadie entra a Instagram a comprar. La gente entra a pasar el rato, y nadie compra porque vio una historia.
