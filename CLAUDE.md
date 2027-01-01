@@ -38,7 +38,8 @@
 - Son dos problemas distintos: llegar a desconocidos y que respondan las que ya siguen. Primero las que ya siguen, porque son las que empujan el resto.
 - Punto de partida (1/1/2027): 133 seguidores, 80% mujeres, la mayoría de 25 a 44, más de la mitad de San Lorenzo y Puerto San Martín. Cada historia llega a 15-17 cuentas; contestó 1 persona de afuera.
 - La mayoría no ignora las historias: no las ve. En un día con publicaciones se llega a 20-30 seguidoras, máximo 40.
-- La cuenta sigue a 10 personas: les habla a las seguidoras pero casi no las mira a ellas.
+- Seguir a pocas cuentas NO es la causa del silencio (corrección de Aldy): hay cuentas que casi no siguen a nadie y les responden un montón. No convertir un dato llamativo en la causa sin probarlo.
+- Hipótesis sin probar: no queda claro para qué seguir a Ancladas, porque mezcla carteras, remeras de Boca, lencería, duendes y oráculo.
 - El día con más vistas de seguidoras fue el del encuentro del cumple. La comunidad se vive; las historias la cuentan, no la reemplazan.
 - Cada prueba: una sola idea, una semana, y el número que tiene que mover escrito antes de empezar. Si no lo mueve, se anota por qué y se cambia la idea, no el diseño.
 
