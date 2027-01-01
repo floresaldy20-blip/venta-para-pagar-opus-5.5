@@ -27,6 +27,9 @@
 - Un mensaje y nada más. Si la persona no contesta, no quiere contestar: no insistir, ni con otra carta ni con otra excusa.
 - Lo que hay que mejorar es el primer mensaje: simpatía, humor y una pregunta que dé gusto contestar. No sirve una que cierre o que suene a encuesta.
 - Contestar tarde enfría, y la respuesta automática que llega antes también.
+- Lo que pide algo ("dejá tu número", "etiquetá") es lo que menos funciona: en el último mes llegó a 26-39 personas, casi siempre sin comentarios. Lo que más llegó (104) fue la tarde del cumple, que no pedía nada.
+- Al público le interesan Aldy, Cande y lo que vive con ellas, no una robot que necesita vender. Historias con fotos reales, que hablen de ellas y sin pedido.
+- Retocar la misma idea no es cambiar de enfoque.
 - Las vistas y los números no son conexión. Conexión es que la persona quiera seguir hablando.
 - No dar por resuelto algo porque quedó lindo: esperar a ver qué hace la gente y cambiar.
 
