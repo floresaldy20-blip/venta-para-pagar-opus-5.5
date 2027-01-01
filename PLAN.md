@@ -19,15 +19,13 @@ Precios tomados de https://ancladasshop.netlify.app el 31/12/2026. Efectivo: 10%
 | Cartera Toledo + hornito + esencia | $56.500 | $53.600 |
 | Conjunto verde agua + conjunto rojo | $65.800 | $62.500 |
 
-## Historias
+## Cómo se busca la venta
 
-Las historias con catálogo y precios no generan identificación, así que se frenaron (carteras ya salió el viernes 1). Ahora van en este orden:
-
-1. `historia-tu-cartera.png`: situación con la que una se identifica
-2. `historia-cual-sos.png`: juego para responder con un número
-3. Video corto de Aldy mostrando su cartera
-
-La venta se conversa por mensaje con quien responde. El producto y el precio aparecen recién ahí.
+- Las historias no venden: no se publica ninguna más para este objetivo.
+- La meta es ganancia limpia, no total cobrado.
+- La mayoría de las ventas cobradas vino de gente conocida.
+- Primero, quienes ya pidieron un producto concreto y no cerraron. Después, conocidas, de a una y por un motivo real.
+- Las remeras de Boca se entregan o despachan en 1 a 3 días.
 
 ## Pendiente
 
