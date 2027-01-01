@@ -38,6 +38,7 @@
 - Cada historia se tiene que entender sola, para alguien que pasa scrolleando y no conoce a nadie: decir quién es cada persona y explicar el remate ("resultó que era Cande, una de las dueñas", no "era Cande").
 - Nunca mostrar a la marca fracasando: nada de "me contestaron 3" ni "ventas: 0" en público. Esos números se le cuentan a Aldy, no a la gente.
 - Una sola historia por vez y casi sin texto. Lo primero es entretener: chiste, chisme, papelón. Dar algo a cambio de la respuesta, no pedirla porque sí.
+- No abrir un hilo nuevo sin cerrar el anterior: marea. El hilo en curso es Coral y sus 48 horas; toda historia nueva tiene que seguir de ahí (la del grupo de amigas se frenó por esto).
 - Camino elegido por Aldy: reportes de Coral cada tantas horas, para que la gente siga si la inteligencia artificial logra vender. Todo lo que se cuenta tiene que haber pasado. Si pasan las 48 horas sin venta, la historia sigue.
 - Las vistas y los números no son conexión. Conexión es que la persona quiera seguir hablando.
 - No dar por resuelto algo porque quedó lindo: esperar a ver qué hace la gente y cambiar.
