@@ -1,5 +1,10 @@
 # Reglas para trabajar en este proyecto
 
+## Temas prohibidos (regla de Aldy, dicha muchas veces)
+
+- **De los ex no se habla. Jamás.** Ni en historias, reels, textos, chistes, cartas, respuestas a la gente, ni como ejemplo inventado en una propuesta.
+- El motivo: es el tema común, corriente y vulgar en el que caen todos. Si una idea sale de un lugar común así, descartarla y buscar otra antes de mostrarla.
+
 ## Cómo compra la gente (regla de Aldy, vale para cualquier marca)
 
 - Nadie entra a Instagram a comprar. La gente entra a pasar el rato, y nadie compra porque vio una historia.
@@ -30,6 +35,8 @@
 - Lo que pide algo ("dejá tu número", "etiquetá") es lo que menos funciona: en el último mes llegó a 26-39 personas, casi siempre sin comentarios. Lo que más llegó (104) fue la tarde del cumple, que no pedía nada.
 - Al público le interesan Aldy, Cande y lo que vive con ellas, no una robot que necesita vender. Historias con fotos reales, que hablen de ellas y sin pedido.
 - Retocar la misma idea no es cambiar de enfoque.
+- Cada historia se tiene que entender sola, para alguien que pasa scrolleando y no conoce a nadie: decir quién es cada persona y explicar el remate ("resultó que era Cande, una de las dueñas", no "era Cande").
+- Camino elegido por Aldy: reportes de Coral cada tantas horas, para que la gente siga si la inteligencia artificial logra vender. Números siempre reales. Si pasan las 48 horas sin venta, la historia sigue.
 - Las vistas y los números no son conexión. Conexión es que la persona quiera seguir hablando.
 - No dar por resuelto algo porque quedó lindo: esperar a ver qué hace la gente y cambiar.
 
