@@ -16,13 +16,15 @@ Sin interacción no hay mensajes, y sin mensajes no hay ventas. Va primero la in
 - La charla se cortó porque la primera respuesta entregó todo (la carta entera). La próxima tiene que dejar algo abierto.
 - Medir cada semana: cuentas alcanzadas, personas de afuera que escriben y charlas de más de dos mensajes.
 
-## La voz de Ancladas: "Andan diciendo"
+## El estilo del feed (aprobado en general el 1/1/2027, en pulido)
 
-- A Aldy le gustó (1/1/2027). Une todos los productos: "andan diciendo que soy..." y una palabra (caprichosa, intensa, brava). Cierre: "Andan diciendo. Que digan." Sale de su propia colección de remeras.
-- Referencia que mandó Aldy: una tienda que vende de todo y se entiende porque siempre habla con la misma voz.
-- `carruseles/`: del 04 al 12 (formato NN-placa.jpg), hechos sobre los de Canva con tapa y cierre nuevos. No publicar ninguno sin el sí de Aldy a esa pieza.
-- Usar "andan diciendo que soy..." solo cuando el producto muestra por qué (neceser: desordenada; bolso enorme: exagerada; la remera que lo dice). Aldy rechazó "insoportable" con lencería y "fresca" con un vaso: no se entendían. En 07, 08, 09 y 11 quedó la tapa original.
-- Los cierres no le dan tareas a la gente ("dejá tu número", "etiquetá a").
+- Tapa: una sola palabra linda (caprichosa, bruja, brava, iconic, fresca, exagerada, coqueta) y el producto adelante, tapando apenas el borde de las letras. El producto es lo más grande; la palabra acompaña. Sin "andan diciendo que soy": con lencería y vasos no se entendía.
+- Poco texto: no se lee. Adentro, producto, talle si lleva y precio.
+- Rayas verticales naranja, magenta y rosa; letra Anton. Formato 1080x1350.
+- Remeras: las fotos sobre la manta, sin nada agregado, porque la frase ya está en la remera.
+- Lencería: no usar el conjunto de lunares con flores grandes.
+- `carruseles/`: el 04 ya está en este estilo; del 05 al 12 todavía están en la versión anterior y no se publican así.
+- No publicar ninguno sin el sí de Aldy a la pieza terminada. Los cierres no le dan tareas a la gente.
 
 ## Filtro antes de mostrar una pieza
 
