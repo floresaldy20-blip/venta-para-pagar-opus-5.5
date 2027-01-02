@@ -23,8 +23,14 @@ Sin interacción no hay mensajes, y sin mensajes no hay ventas. Va primero la in
 - Rayas verticales naranja, magenta y rosa; letra Anton. Formato 1080x1350.
 - Remeras: las fotos sobre la manta, sin nada agregado, porque la frase ya está en la remera.
 - Lencería: no usar el conjunto de lunares con flores grandes.
-- `carruseles/` (NN-foto.jpg), todos en este estilo: 04 caprichosa (cómo comprar; programado para el 2/1 a las 12), 05 remeras, 06 exagerada (carteras), 07 brava (cintos), 08 iconic (lencería), 09 fresca (vasos), 10 Boca y tu frase, 11 divina (lencería), 12 coqueta (neceseres), 13 bruja (hornitos). Falta el sí de Aldy del 05 al 13, y confirmar que los conjuntos de lencería sigan estando.
+- `carruseles/` (NN-foto.jpg), todos en este estilo: 04 caprichosa (cómo comprar; programado para el 2/1 a las 12), 05 remeras, 06 exagerada (carteras), 07 brava (cintos), 08 iconic (lencería), 09 fresca (vasos), 10 Boca y tu frase, 11 divina (lencería), 12 coqueta (neceseres), 13 bruja (hornitos). Falta confirmar que los conjuntos de lencería sigan estando.
 - No publicar ninguno sin el sí de Aldy a la pieza terminada. Los cierres no le dan tareas a la gente.
+
+## Calendario de carruseles (hora argentina, ya programados el 2/1/2027)
+
+Sáb 2: 12:00 Caprichosa, 18:30 remeras. Dom 3, 19:00 Bruja. Lun 4, 18:00 Exagerada. Mié 6, 12:30 Brava. Vie 8, 18:30 Boca. Sáb 9, 16:30 Coqueta. Dom 10, 20:30 Fresca. Lencería (Iconic y Divina): sin fecha hasta confirmar stock.
+
+Por qué: en diciembre la mayoría de los mensajes llegó entre las 15:30 y las 20, y todo se publicaba después de las 20. Alcance a seguidoras: mejor de viernes a lunes, flojo martes, miércoles y jueves. Son pocos datos, así que los horarios van variados para comparar después del 10/1.
 
 ## Filtro antes de mostrar una pieza
 
