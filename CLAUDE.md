@@ -16,6 +16,13 @@ Sin interacción no hay mensajes, y sin mensajes no hay ventas. Va primero la in
 - La charla se cortó porque la primera respuesta entregó todo (la carta entera). La próxima tiene que dejar algo abierto.
 - Medir cada semana: cuentas alcanzadas, personas de afuera que escriben y charlas de más de dos mensajes.
 
+## La voz de Ancladas: "Andan diciendo"
+
+- A Aldy le gustó (1/1/2027). Une todos los productos: "andan diciendo que soy..." y una palabra (caprichosa, intensa, brava). Cierre: "Andan diciendo. Que digan." Sale de su propia colección de remeras.
+- Referencia que mandó Aldy: una tienda que vende de todo y se entiende porque siempre habla con la misma voz.
+- `carruseles/`: del 04 al 12 (formato NN-placa.jpg), hechos sobre los de Canva con tapa y cierre nuevos. No publicar ninguno sin el sí de Aldy a esa pieza.
+- Los cierres no le dan tareas a la gente ("dejá tu número", "etiquetá a").
+
 ## Filtro antes de mostrar una pieza
 
 1. Contexto: alguien que no nos conoce tiene que entender en los primeros segundos quién habla, por qué lo dice y qué tiene que ver con Ancladas.
