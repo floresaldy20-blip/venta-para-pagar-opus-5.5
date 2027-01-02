@@ -32,6 +32,10 @@ Sáb 2: 12:00 Caprichosa, 18:30 remeras. Dom 3, 19:00 Bruja. Lun 4, 18:00 Exager
 
 Por qué: en diciembre la mayoría de los mensajes llegó entre las 15:30 y las 20, y todo se publicaba después de las 20. Alcance a seguidoras: mejor de viernes a lunes, flojo martes, miércoles y jueves. Son pocos datos, así que los horarios van variados para comparar después del 10/1.
 
+## Límite: cuentas personales
+
+Las cuentas personales de Aldy y Cande no se usan para vender ni para difundir Ancladas (ni colaboraciones, ni etiquetas). No volver a proponerlo.
+
 ## Filtro antes de mostrar una pieza
 
 1. Contexto: alguien que no nos conoce tiene que entender en los primeros segundos quién habla, por qué lo dice y qué tiene que ver con Ancladas.
