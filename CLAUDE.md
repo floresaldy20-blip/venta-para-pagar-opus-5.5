@@ -21,6 +21,7 @@ Sin interacción no hay mensajes, y sin mensajes no hay ventas. Va primero la in
 - A Aldy le gustó (1/1/2027). Une todos los productos: "andan diciendo que soy..." y una palabra (caprichosa, intensa, brava). Cierre: "Andan diciendo. Que digan." Sale de su propia colección de remeras.
 - Referencia que mandó Aldy: una tienda que vende de todo y se entiende porque siempre habla con la misma voz.
 - `carruseles/`: del 04 al 12 (formato NN-placa.jpg), hechos sobre los de Canva con tapa y cierre nuevos. No publicar ninguno sin el sí de Aldy a esa pieza.
+- Usar "andan diciendo que soy..." solo cuando el producto muestra por qué (neceser: desordenada; bolso enorme: exagerada; la remera que lo dice). Aldy rechazó "insoportable" con lencería y "fresca" con un vaso: no se entendían. En 07, 08, 09 y 11 quedó la tapa original.
 - Los cierres no le dan tareas a la gente ("dejá tu número", "etiquetá a").
 
 ## Filtro antes de mostrar una pieza
