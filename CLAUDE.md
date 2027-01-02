@@ -11,7 +11,8 @@ Sin interacción no hay mensajes, y sin mensajes no hay ventas. Va primero la in
 
 - Punto de partida, 1/1: 133 seguidores, las historias llegan a 26 cuentas como máximo, 1 sola persona de afuera contestó y la charla no siguió.
 - Tres problemas en orden: (1) que la vean, (2) que escriban, (3) que la charla siga.
-- Lo que dio mejor señal: los videos de chat de Coral casi no se adelantan (2 toques en 12 vistas, contra 23 en 34 de la historia de feliz año). Son pocos datos.
+- Lo que dio mejor señal: los videos de chat de Coral se adelantan algo menos que las placas (9 toques en 18 vistas, contra 25 en 37 de la historia de feliz año, a las 21:12). La primera medición parecía mucho mejor y se achicó. Nadie contestó.
+- En diciembre lo más visto fue lo más humano: el video del cumple (104 cuentas) y los pedidos en preparación (62). Las placas con preguntas quedaron entre 26 y 47, casi todas sin comentarios.
 - La charla se cortó porque la primera respuesta entregó todo (la carta entera). La próxima tiene que dejar algo abierto.
 - Medir cada semana: cuentas alcanzadas, personas de afuera que escriben y charlas de más de dos mensajes.
 
